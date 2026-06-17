@@ -1,0 +1,82 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="10dp"
+    android:background="@android:color/background_light">
+
+    <ImageButton
+        android:id="@+id/buttonBack"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="0dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="Назад"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_back_arrow" />
+
+    <TextView
+        android:id="@+id/textViewTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Добавить сайт"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_below="@id/buttonBack"
+        android:layout_marginBottom="24dp" />
+
+    <EditText
+        android:id="@+id/editTextSiteName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Название сайта"
+        android:padding="12dp"
+        android:background="@drawable/edittext_background"
+        android:layout_marginBottom="16dp"
+        android:layout_below="@id/textViewTitle" />
+
+    <EditText
+        android:id="@+id/editTextSiteUrl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="URL сайта"
+        android:inputType="textUri"
+        android:padding="12dp"
+        android:background="@drawable/edittext_background"
+        android:layout_marginBottom="16dp"
+        android:layout_below="@id/editTextSiteName" />
+
+    <EditText
+        android:id="@+id/editTextEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:padding="12dp"
+        android:background="@drawable/edittext_background"
+        android:layout_marginBottom="16dp"
+        android:layout_below="@id/editTextSiteUrl" />
+
+    <EditText
+        android:id="@+id/editTextPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Пароль (опционально)"
+        android:inputType="textPassword"
+        android:padding="12dp"
+        android:background="@drawable/edittext_background"
+        android:layout_marginBottom="24dp"
+        android:layout_below="@id/editTextEmail" />
+
+    <Button
+        android:id="@+id/buttonAddSite"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Добавить сайт"
+        android:backgroundTint="@color/black"
+        android:layout_marginBottom="16dp"
+        android:padding="12dp"
+        android:layout_below="@id/editTextPassword" />
+</RelativeLayout>

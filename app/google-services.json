@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "170484793698",
+    "project_id": "yakrut-d302a",
+    "storage_bucket": "yakrut-d302a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:170484793698:android:394171a29df35b6344ec3b",
+        "android_client_info": {
+          "package_name": "com.example.yakrut"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgsxeASp63oO2F2X_84H5btukeq_M0Eng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
